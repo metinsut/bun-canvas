@@ -1,0 +1,9 @@
+[build]
+outdir = "dist"
+target = "bun"
+sourcemap = "external"
+
+[build.naming]
+entry = "[dir]/[name].[ext]"
+chunk = "[name]-[hash].[ext]"
+asset = "[name]-[hash].[ext]"

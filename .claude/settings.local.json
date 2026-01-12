@@ -5,7 +5,9 @@
       "Bash(bun build:*)",
       "Bash(./game)",
       "Bash(chmod:*)",
-      "Bash(bun:*)"
+      "Bash(bun:*)",
+      "Bash(tree:*)",
+      "Bash(NODE_ENV=production bun:*)"
     ]
   }
 }

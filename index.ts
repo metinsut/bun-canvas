@@ -1,12 +1,11 @@
+import { serve } from "bun";
 import { routes } from "./server/routes";
 
-const server = Bun.serve({
-  port: 3001,
-  routes: routes,
-  development: {
-    hmr: true,
-    console: true,
-  },
+const isDev = process.env.NODE_ENV === "development";
+
+const server = serve({
+  routes,
+  development: isDev,
 });
 
-console.log(`🎮 Oyun sunucusu çalışıyor: ${server.url}`);
+console.log(`Listening on ${server.url}`);
