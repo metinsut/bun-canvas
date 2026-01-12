@@ -5,7 +5,7 @@
   "private": true,
   "scripts": {
     "dev": "NODE_ENV=development bun --hot index.ts",
-    "build": "bun build --target=bun --outdir=dist --sourcemap=external ./index.ts",
+    "build": "rm -rf dist && bun build --target=bun --outdir=dist --sourcemap=external ./index.ts",
     "start": "NODE_ENV=production bun dist/index.js",
     "lint": "bunx @biomejs/biome check .",
     "lint:fix": "bunx @biomejs/biome check . --write",
