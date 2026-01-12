@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(bun --hot index.ts)",
+      "Bash(bun build:*)",
+      "Bash(./game)",
+      "Bash(chmod:*)",
+      "Bash(bun:*)"
+    ]
+  }
+}
